@@ -39,7 +39,7 @@ async function seedDemoUser() {
     create: adminUser,
   })
   
-  console.log(`✅ Admin user created: ${adminUser.email} / password: admin`)
+  console.log(`Admin user created: ${adminUser.email} / password: admin`)
 }
 
 async function seedTranscriptsNike() {

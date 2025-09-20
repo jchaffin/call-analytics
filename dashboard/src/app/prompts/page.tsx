@@ -47,7 +47,7 @@ function unflattenObject(flattened: Record<string, any>): any {
 
 export default function PromptsPage() {
   const { data: session } = useSession();
-  const [activeTab, setActiveTab] = useState<'schema' | 'prompt' | 'example'>('schema');
+  const [activeTab, setActiveTab] = useState<'schema' | 'prompt'>('schema');
   const [schema, setSchema] = useState('');
   const [prompt, setPrompt] = useState('');
   const [example, setExample] = useState('');
@@ -63,10 +63,9 @@ export default function PromptsPage() {
   const loadCurrentConfig = async () => {
     try {
       setLoading(true);
-      const [schemaRes, promptRes, exampleRes] = await Promise.all([
+      const [schemaRes, promptRes] = await Promise.all([
         fetch('/api/schema'),
-        fetch('/api/prompts'),
-        fetch('/api/examples')
+        fetch('/api/prompts')
       ]);
       
       if (schemaRes.ok) {
@@ -77,12 +76,6 @@ export default function PromptsPage() {
       if (promptRes.ok) {
         const promptData = await promptRes.json();
         setPrompt(promptData.prompt || '');
-      }
-      
-      if (exampleRes.ok) {
-        const exampleData = await exampleRes.json();
-        setExample(JSON.stringify(exampleData.example, null, 2));
-        setExampleForm(exampleData.example);
       }
     } catch (err) {
       console.error('Failed to load config:', err);
@@ -217,16 +210,6 @@ export default function PromptsPage() {
             }`}
           >
             System Prompt
-          </button>
-          <button
-            onClick={() => setActiveTab('example')}
-            className={`py-2 px-1 border-b-2 font-medium text-sm transition-colors ${
-              activeTab === 'example'
-                ? 'border-[var(--primary)] text-[var(--primary)]'
-                : 'border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-gray-300'
-            }`}
-          >
-            Example JSON
           </button>
         </nav>
       </div>
