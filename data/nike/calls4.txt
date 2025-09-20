@@ -1,0 +1,22 @@
+Call 4 - Escalated (Unsuccessful)
+Intent: Product Question
+Outcome: Escalated - No Human Available
+AI Agent: Hi, thanks for calling Nike. Am I speaking with David?
+Customer: Yes.
+AI Agent: Hi David, thanks for calling. I can access your account and help answer any questions. What can I help you with today?
+Customer: I need help with sizing for the Air Force 1s. I usually wear a 10 but heard they run big.
+AI Agent: I can help with general sizing information. Air Force 1s typically run about half a size large, so many customers size down. However, for the best fit recommendation, I'd like to connect you with our product specialist.
+Customer: That would be great.
+AI Agent: Let me transfer you to our product team now.
+AI Agent: Thanks for calling Nike. Our customer service team is experiencing higher than normal volume. We are available to answer all inquiries by email at this time. Please reach out to us directly at help@nike.com. We appreciate your understanding. Have a great day.
+Call 5 - Escalated (Unsuccessful)
+Intent: Membership Question
+Outcome: Escalated - No Human Available
+AI Agent: Hi, thanks for calling Nike. Am I speaking with Lisa?
+Customer: Yes.
+AI Agent: Hi Lisa, thanks for calling. I can access your account and help answer any questions. What can I help you with today?
+Customer: I want to cancel my Nike membership and get a refund for this month.
+AI Agent: I understand you'd like to cancel your Nike membership. For membership cancellations and refund requests, I'll need to connect you with our membership team who can process that for you.
+Customer: Okay, please do that.
+AI Agent: Let me transfer you now.
+AI Agent: Thanks for calling Nike. Our customer service team is experiencing higher than normal volume. We are available to answer all inquiries by email at this time. Please reach out to us directly at help@nike.com. We appreciate your understanding. Have a great day.
